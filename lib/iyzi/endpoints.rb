@@ -21,6 +21,15 @@ module Iyzi
     THREEDS_INITIALIZE       = '/payment/iyzipos/initialize3ds/ecom'.freeze
     THREEDS_PAYMENT_CREATE   = '/payment/iyzipos/auth3ds/ecom'.freeze
 
+    # REFUND
+    REFUND                   = '/v2/payment/refund'.freeze
+
+    # CANCEL
+    CANCEL                   = '/payment/cancel'.freeze
+
+    # PAYMENT DETAIL
+    PAYMENT_DETAIL         = 'payment/detail'.freeze
+
     # HTTP VERBS
     HTTP_POST    = 'post'.freeze
     HTTP_GET     = 'get'.freeze

@@ -43,5 +43,17 @@ module Iyzi
     def threeds_payment_create(options, &block)
       Requests::ThreedsPaymentCreate.new(options).response(&block)
     end
+
+    def refund(options, &block)
+      Requests::Refund.new(options).response(&block)
+    end
+
+    def cancel(options, &block)
+      Requests::Cancel.new(options).response(&block)
+    end
+
+    def payment_detail(options, &block)
+      Requests::PaymentDetail.new(options).response(&block)
+    end
   end
 end

@@ -23,6 +23,9 @@ require 'iyzi/pki_builders/bin_control'
 require 'iyzi/pki_builders/installment_info'
 require 'iyzi/pki_builders/threeds_initialize'
 require 'iyzi/pki_builders/threeds_payment_create'
+require 'iyzi/pki_builders/refund'
+require 'iyzi/pki_builders/cancel'
+require 'iyzi/pki_builders/payment_detail'
 
 # Requests
 require 'iyzi/request'
@@ -36,6 +39,9 @@ require 'iyzi/requests/bin_control'
 require 'iyzi/requests/installment_info'
 require 'iyzi/requests/threeds_initialize'
 require 'iyzi/requests/threeds_payment_create'
+require 'iyzi/requests/refund'
+require 'iyzi/requests/cancel'
+require 'iyzi/requests/payment_detail'
 
 # Misc
 require 'active_support/all'
